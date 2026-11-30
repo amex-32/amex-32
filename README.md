@@ -1,21 +1,48 @@
-## Salut, moi c'est amex 👋
+<p align="center">
+  <img src="header.svg" alt="amex : développeur, outils OSINT de bureau" width="100%">
+</p>
 
-Développeur. J'aime les outils de bureau simples et utiles, surtout autour de l'OSINT.
+## À propos
 
-### 🔭 Projet phare : [Sonar](https://github.com/amex-32/sonar)
+Je développe des outils de bureau simples et utiles, surtout autour de l'OSINT. J'aime les applications qui marchent hors ligne et qui gardent les données sur l'ordinateur.
 
-Lanceur OSINT de bureau pour Windows, Linux et macOS.
+- Je travaille surtout en Python
+- J'ai aussi fait des projets en Go et en JavaScript
 
-- Investigations par cible
-- Graphe d'entités
-- Rapports
-- IA locale facultative (Ollama)
+## Projet à la une : Sonar
 
-**Technos :** Python · Tkinter · SQLite · Ollama
+Sonar est un lanceur OSINT de bureau pour Windows, Linux et macOS. Il regroupe les outils, suit chaque investigation, relie les entités trouvées et produit des rapports. Un assistant IA local (Ollama) est disponible si on le souhaite.
 
-### 📁 Autres projets
+<p align="center">
+  <a href="https://github.com/amex-32/sonar">
+    <img src="https://raw.githubusercontent.com/amex-32/sonar/main/docs/images/dashboard.png" alt="Tableau de bord de Sonar (données fictives)" width="100%">
+  </a>
+</p>
 
-- [choubigroup-groupie-tracker](https://github.com/amex-32/choubigroup-groupie-tracker) : Groupie Tracker en Go
-- [forum-team-xxl](https://github.com/amex-32/forum-team-xxl) : forum musical (projet d'équipe)
-- [boutique-js](https://github.com/amex-32/boutique-js) : boutique e-commerce en JS
-- [pixelworld](https://github.com/amex-32/pixelworld)
+<p align="center">
+  <img src="https://raw.githubusercontent.com/amex-32/sonar/main/docs/images/graph.png" alt="Graphe d'entités de Sonar" width="49%">
+  <img src="https://raw.githubusercontent.com/amex-32/sonar/main/docs/images/reports.png" alt="Page Rapports de Sonar" width="49%">
+</p>
+
+**Python 3.12 → Tkinter → SQLite**, avec une IA locale facultative via **Ollama**.
+
+[Voir le code et le guide d'installation](https://github.com/amex-32/sonar)
+
+## Autres projets
+
+| Projet | Description |
+| --- | --- |
+| [choubigroup-groupie-tracker](https://github.com/amex-32/choubigroup-groupie-tracker) | Groupie Tracker en Go |
+| [forum-team-xxl](https://github.com/amex-32/forum-team-xxl) | Forum musical (projet d'équipe) |
+| [boutique-js](https://github.com/amex-32/boutique-js) | Boutique e-commerce en JS |
+| [pixelworld](https://github.com/amex-32/pixelworld) | PixelWorld |
+
+## Outils
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Tkinter](https://img.shields.io/badge/Tkinter-2B5B84?style=for-the-badge)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
