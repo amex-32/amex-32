@@ -15,7 +15,7 @@ Sonar est un lanceur OSINT de bureau pour Windows, Linux et macOS. Il regroupe l
 
 <p align="center">
   <a href="https://github.com/amex-32/sonar">
-    <img src="https://raw.githubusercontent.com/amex-32/sonar/main/docs/images/dashboard.png" alt="Tableau de bord de Sonar (données fictives)" width="100%">
+    <img src="https://raw.githubusercontent.com/amex-32/sonar/main/docs/images/demo.gif" alt="Démo de Sonar : tableau de bord, investigations, graphe, rapports, IA locale (données fictives)" width="100%">
   </a>
 </p>
 
