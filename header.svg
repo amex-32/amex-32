@@ -25,5 +25,5 @@
   </g>
   <text x="290" y="100" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="46" font-weight="700" fill="#e8f1f8">amex</text>
   <text x="290" y="140" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" fill="#9fb3c8">Développeur · outils OSINT de bureau</text>
-  <text x="290" y="172" font-family="Consolas, monospace" font-size="16" fill="#2ee6a6">$ sonar --scan</text>
+  <text x="290" y="172" font-family="Consolas, monospace" font-size="16" fill="#2ee6a6">$ noctule --scan</text>
 </svg>

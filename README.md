@@ -9,24 +9,24 @@ Je développe des outils de bureau simples et utiles, surtout autour de l'OSINT.
 - Je travaille surtout en Python
 - J'ai aussi fait des projets en Go et en JavaScript
 
-## Projet à la une : Sonar
+## Projet à la une : Noctule
 
-Sonar est un lanceur OSINT de bureau pour Windows, Linux et macOS. Il regroupe les outils, suit chaque investigation, relie les entités trouvées et produit des rapports. Un assistant IA local (Ollama) est disponible si on le souhaite.
+Noctule est un lanceur OSINT de bureau pour Windows, Linux et macOS. Il regroupe les outils, suit chaque investigation, relie les entités trouvées et produit des rapports. Un assistant IA local (Ollama) est disponible si on le souhaite.
 
 <p align="center">
-  <a href="https://github.com/amex-32/sonar">
-    <img src="https://raw.githubusercontent.com/amex-32/sonar/main/docs/images/demo.gif" alt="Démo de Sonar : tableau de bord, investigations, graphe, rapports, IA locale (données fictives)" width="100%">
+  <a href="https://github.com/amex-32/noctule">
+    <img src="https://raw.githubusercontent.com/amex-32/noctule/main/docs/images/demo.gif" alt="Démo de Noctule : tableau de bord, investigations, graphe, rapports, IA locale (données fictives)" width="100%">
   </a>
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/amex-32/sonar/main/docs/images/graph.png" alt="Graphe d'entités de Sonar" width="49%">
-  <img src="https://raw.githubusercontent.com/amex-32/sonar/main/docs/images/reports.png" alt="Page Rapports de Sonar" width="49%">
+  <img src="https://raw.githubusercontent.com/amex-32/noctule/main/docs/images/graph.png" alt="Graphe d'entités de Noctule" width="49%">
+  <img src="https://raw.githubusercontent.com/amex-32/noctule/main/docs/images/reports.png" alt="Page Rapports de Noctule" width="49%">
 </p>
 
 **Python 3.12 → Tkinter → SQLite**, avec une IA locale facultative via **Ollama**.
 
-[Voir le code et le guide d'installation](https://github.com/amex-32/sonar)
+[Voir le code et le guide d'installation](https://github.com/amex-32/noctule)
 
 ## Autres projets
 
