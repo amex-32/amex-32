@@ -5,10 +5,11 @@
 <p align="center">
   <a href="https://github.com/amex-32/noctule"><img src="https://img.shields.io/github/stars/amex-32/noctule?style=for-the-badge&logo=github&label=Noctule&color=2ee6a6&labelColor=0b1320" alt="Étoiles de Noctule"></a>
   <a href="https://github.com/amex-32?tab=followers"><img src="https://img.shields.io/github/followers/amex-32?style=for-the-badge&logo=github&color=7c5cff&labelColor=0b1320" alt="Abonnés"></a>
+  <a href="https://alexandre-k.vercel.app"><img src="https://img.shields.io/badge/Portfolio-alexandre--k.vercel.app-a3e635?style=for-the-badge&labelColor=0b1320" alt="Mon portfolio"></a>
   <img src="https://komarev.com/ghpvc/?username=amex-32&style=for-the-badge&color=2ee6a6&label=VISITES" alt="Visites du profil">
 </p>
 
-## 👋 Salut, moi c'est Alexandre
+## Salut, moi c'est Alexandre
 
 <img align="right" src="https://raw.githubusercontent.com/amex-32/noctule/main/docs/images/graph.png" width="380" alt="Graphe d'entités de Noctule">
 
@@ -18,14 +19,13 @@ amex = {
     "aime":     ["le hors-ligne", "les données qui restent sur la machine"],
     "code":     ["Python", "Go", "JavaScript"],
     "outils":   ["Tkinter", "SQLite", "Ollama", "Git"],
-    "en_ce_moment": "Noctule 🦇",
-    "fond_sonore":  "🎧 toujours",
+    "en_ce_moment": "Noctule",
 }
 ```
 
 <br clear="right">
 
-## 🎧 J'aime vraiment la musique
+## J'aime vraiment la musique
 
 <p align="center">
   <img src="assets/music.svg" alt="Égaliseur animé : je code toujours avec de la musique" width="100%">
@@ -33,7 +33,7 @@ amex = {
 
 Elle est même dans mes projets : [forum-team-xxl](https://github.com/amex-32/forum-team-xxl) est un forum musical et [groupie-tracker](https://github.com/amex-32/choubigroup-groupie-tracker) suit des groupes et leurs concerts.
 
-## 🦇 Projet à la une : Noctule
+## Projet à la une : Noctule
 
 Lanceur OSINT de bureau pour Windows, Linux et macOS. Il regroupe les outils, suit chaque investigation, relie les entités trouvées et produit des rapports. Assistant IA local (Ollama) en option.
 
@@ -48,7 +48,7 @@ Lanceur OSINT de bureau pour Windows, Linux et macOS. Il regroupe les outils, su
   <a href="https://github.com/amex-32/noctule">Voir le code et le guide d'installation →</a>
 </p>
 
-## 🧰 Autres projets
+## Autres projets
 
 | Projet | Stack | Description |
 | --- | --- | --- |
@@ -56,32 +56,21 @@ Lanceur OSINT de bureau pour Windows, Linux et macOS. Il regroupe les outils, su
 | [forum-team-xxl](https://github.com/amex-32/forum-team-xxl) | JavaScript | Forum musical (projet d'équipe) |
 | [boutique-js](https://github.com/amex-32/boutique-js) | JavaScript | Boutique e-commerce |
 | [pixelworld](https://github.com/amex-32/pixelworld) | JavaScript | PixelWorld |
-| [portfolio](https://github.com/amex-32/portfolio) | HTML | Mon portfolio |
+| [portfolio](https://github.com/amex-32/portfolio) | HTML | Mon portfolio : [alexandre-k.vercel.app](https://alexandre-k.vercel.app) |
 
-## 🛠️ Stack
+## Stack
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,go,js,html,css,sqlite,git,github,linux,windows,vscode&theme=dark" alt="Python, Go, JavaScript, HTML, CSS, SQLite, Git, GitHub, Linux, Windows, VS Code">
 </p>
 
-## 🏙️ Ma ville GitHub
+## Ma ville GitHub
 
-Chaque immeuble est un jour de contributions. Elle grandit toute seule, régénérée chaque nuit.
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="profile-3d-contrib/profile-night-rainbow.svg">
-    <source media="(prefers-color-scheme: light)" srcset="profile-3d-contrib/profile-season.svg">
-    <img src="profile-3d-contrib/profile-night-rainbow.svg" alt="Ville 3D isométrique de mes contributions GitHub" width="100%">
-  </picture>
-</p>
+Chaque immeuble est un jour de commits. Elle est régénérée chaque nuit.
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/snake/snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/snake/snake.svg">
-    <img src="assets/snake/snake.svg" alt="Serpent qui mange mes contributions" width="100%">
-  </picture>
+  <img src="profile-3d-contrib/profile-lime.svg" alt="Ville 3D isométrique de mes commits GitHub" width="100%">
 </p>
 
-<p align="center"><sub>🦇 Fait hors ligne, avec un casque sur les oreilles.</sub></p>
+
+

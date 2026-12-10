@@ -1,0 +1,11 @@
+{
+  "type": "normal",
+  "fileName": "profile-lime.svg",
+  "backgroundColor": "#0b1320",
+  "foregroundColor": "#e8f1f8",
+  "strongColor": "#a3e635",
+  "weakColor": "#9fb3c8",
+  "radarColor": "#a3e635",
+  "growingAnimation": true,
+  "contribColors": ["#1a2b1f", "#3f6212", "#65a30d", "#84cc16", "#a3e635"]
+}

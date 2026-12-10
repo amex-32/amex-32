@@ -1,4 +1,4 @@
-name: Ville 3D et snake
+name: Ville 3D des commits
 
 on:
   schedule:
@@ -7,7 +7,6 @@ on:
   push:
     paths-ignore:
       - "profile-3d-contrib/**"
-      - "assets/snake/**"
 
 permissions:
   contents: write
@@ -21,25 +20,21 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - name: Repartir de zéro
+        run: rm -rf profile-3d-contrib
+
       - name: Ville 3D des contributions
         uses: yoshi389111/github-profile-3d-contrib@v0.9.3
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
-
-      - name: Snake des contributions
-        uses: Platane/snk@v3
-        with:
-          github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            assets/snake/snake.svg
-            assets/snake/snake-dark.svg?palette=github-dark
+          SETTING_JSON: city-settings.json
 
       - name: Commit
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add profile-3d-contrib assets/snake
+          git add -A profile-3d-contrib
           git diff --cached --quiet && exit 0
-          git commit -m "Ville 3D et snake : mise à jour"
+          git commit -m "Ville 3D : mise à jour"
           git push
