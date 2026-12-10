@@ -14,9 +14,9 @@ WIDTH = 58  # largeur de la colonne de droite, en caractères
 INFOS = [
     ("OS", "Windows 11 / Linux"),
     ("Uptime", None),  # calculé depuis la création du compte
-    ("Host", "alexandre-k.vercel.app"),
+    ("Host", "am3x.cc"),
     ("Kernel", "OSINT | Outils de bureau"),
-    ("Shell", "PowerShell"),
+    ("Shell", "Bash"),
     None,
     ("Languages.Programming", "Python, Go, JavaScript"),
     ("Languages.Computer", "HTML, CSS, SQL, JSON"),
@@ -27,7 +27,7 @@ INFOS = [
     ("Project", "Noctule"),
 ]
 CONTACT = [
-    ("Website", "alexandre-k.vercel.app"),
+    ("Website", "portfolio.am3x.cc"),
     ("GitHub", f"github.com/{USER}"),
 ]
 
@@ -117,8 +117,8 @@ def render(ascii_art, lines):
     out = [
         f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-label="Carte de profil de {USER}">',
         "<style>text{font-family:Consolas,'DejaVu Sans Mono',Menlo,monospace;font-size:%dpx;white-space:pre}"
-        ".a{fill:#9fb3c8}.k{fill:#a3e635}.v{fill:#e8f1f8}.d{fill:#4b5d73}.t{fill:#2ee6a6}</style>" % fs,
-        f'<rect width="{w}" height="{h}" rx="12" fill="#0b1320"/>',
+        ".a{fill:#141414}.k{fill:#3f6600}.v{fill:#141414}.d{fill:#a8a8a0}.t{fill:#3f6600}</style>" % fs,
+        f'<rect width="{w}" height="{h}" rx="12" fill="#e8e8e2"/>',
     ]
     for i, line in enumerate(ascii_art):
         out.append(f'<text x="30" y="{y0 + i * lh}" class="a" xml:space="preserve">{escape(line)}</text>')
