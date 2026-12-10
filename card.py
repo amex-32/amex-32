@@ -36,13 +36,19 @@ QUERY = """query($login: String!) { user(login: $login) {
   followers { totalCount }
   pullRequests { totalCount }
   issues { totalCount }
-  repositories(first: 100, ownerAffiliations: OWNER, privacy: PUBLIC) {
-    totalCount nodes { stargazers { totalCount } } }
   contributionsCollection { totalCommitContributions restrictedContributionsCount }
 } }"""
 
 
+def get_json(url, data=None):
+    req = urllib.request.Request(url, data=data, headers={"Authorization": f"bearer {os.environ['GITHUB_TOKEN']}"})
+    with urllib.request.urlopen(req, timeout=30) as r:
+        return json.load(r)
+
+
 def fetch_stats():
+    # Dépôts et étoiles via REST : le jeton d'Action renvoie des nœuds vides en GraphQL pour les autres dépôts.
+    repos = get_json(f"https://api.github.com/users/{USER}/repos?per_page=100&type=owner")
     req = urllib.request.Request(
         "https://api.github.com/graphql",
         data=json.dumps({"query": QUERY, "variables": {"login": USER}}).encode(),
@@ -53,8 +59,8 @@ def fetch_stats():
     c = u["contributionsCollection"]
     return {
         "created": u["createdAt"],
-        "Repos": u["repositories"]["totalCount"],
-        "Stars": sum(n["stargazers"]["totalCount"] for n in u["repositories"]["nodes"]),
+        "Repos": len(repos),
+        "Stars": sum(r["stargazers_count"] for r in repos),
         "Commits": c["totalCommitContributions"] + c["restrictedContributionsCount"],
         "Followers": u["followers"]["totalCount"],
         "PRs": u["pullRequests"]["totalCount"],
