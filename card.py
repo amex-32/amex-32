@@ -27,7 +27,6 @@ INFOS = [
     ("Project", "Noctule"),
 ]
 CONTACT = [
-    ("Website", "portfolio.am3x.cc"),
     ("GitHub", f"github.com/{USER}"),
 ]
 
