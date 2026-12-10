@@ -9,7 +9,7 @@
   <img src="https://komarev.com/ghpvc/?username=amex-32&style=for-the-badge&color=2ee6a6&label=VISITES" alt="Visites du profil">
 </p>
 
-## Salut, moi c'est Alexandre
+## Salut, moi c'est amex
 
 <p align="center">
   <img src="card.svg" alt="Carte de profil façon neofetch : avatar en ASCII, langages, contact et stats GitHub" width="100%">
