@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 140" role="img" aria-labelledby="mt">
+  <title id="mt">Égaliseur animé : je code toujours avec de la musique</title>
+  <rect width="900" height="140" rx="16" fill="#0b1320"/>
+  <text x="40" y="62" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="28" font-weight="700" fill="#e8f1f8">Toujours un casque sur les oreilles</text>
+  <text x="40" y="96" font-family="Consolas, monospace" font-size="16" fill="#2ee6a6">$ play --while coding</text>
+  <g fill="#a3e635" transform="translate(600 110) scale(1 -1)">
+    <rect x="0" width="10" rx="3" height="20"><animate attributeName="height" values="20;70;35;60;20" dur="1.1s" repeatCount="indefinite"/></rect>
+    <rect x="16" width="10" rx="3" height="40"><animate attributeName="height" values="40;15;65;30;40" dur="0.9s" repeatCount="indefinite"/></rect>
+    <rect x="32" width="10" rx="3" height="55"><animate attributeName="height" values="55;25;80;45;55" dur="1.3s" repeatCount="indefinite"/></rect>
+    <rect x="48" width="10" rx="3" height="30"><animate attributeName="height" values="30;75;20;55;30" dur="1s" repeatCount="indefinite"/></rect>
+    <rect x="64" width="10" rx="3" height="65"><animate attributeName="height" values="65;35;50;80;65" dur="1.2s" repeatCount="indefinite"/></rect>
+    <rect x="80" width="10" rx="3" height="25"><animate attributeName="height" values="25;60;40;15;25" dur="0.8s" repeatCount="indefinite"/></rect>
+    <rect x="96" width="10" rx="3" height="50"><animate attributeName="height" values="50;20;70;35;50" dur="1.15s" repeatCount="indefinite"/></rect>
+    <rect x="112" width="10" rx="3" height="35"><animate attributeName="height" values="35;80;25;60;35" dur="0.95s" repeatCount="indefinite"/></rect>
+    <rect x="128" width="10" rx="3" height="60"><animate attributeName="height" values="60;30;75;20;60" dur="1.25s" repeatCount="indefinite"/></rect>
+    <rect x="144" width="10" rx="3" height="20"><animate attributeName="height" values="20;55;35;70;20" dur="1.05s" repeatCount="indefinite"/></rect>
+    <rect x="160" width="10" rx="3" height="45"><animate attributeName="height" values="45;70;20;50;45" dur="0.85s" repeatCount="indefinite"/></rect>
+    <rect x="176" width="10" rx="3" height="30"><animate attributeName="height" values="30;50;75;25;30" dur="1.35s" repeatCount="indefinite"/></rect>
+    <rect x="192" width="10" rx="3" height="55"><animate attributeName="height" values="55;20;45;80;55" dur="1s" repeatCount="indefinite"/></rect>
+    <rect x="208" width="10" rx="3" height="25"><animate attributeName="height" values="25;65;30;55;25" dur="1.2s" repeatCount="indefinite"/></rect>
+    <rect x="224" width="10" rx="3" height="40"><animate attributeName="height" values="40;20;70;35;40" dur="0.9s" repeatCount="indefinite"/></rect>
+    <rect x="240" width="10" rx="3" height="50"><animate attributeName="height" values="50;75;25;60;50" dur="1.1s" repeatCount="indefinite"/></rect>
+  </g>
+</svg>
