@@ -1,4 +1,4 @@
-name: Ville 3D des commits
+name: Ville 3D et carte
 
 on:
   schedule:
@@ -7,6 +7,7 @@ on:
   push:
     paths-ignore:
       - "profile-3d-contrib/**"
+      - "card.svg"
 
 permissions:
   contents: write
@@ -30,11 +31,17 @@ jobs:
           USERNAME: ${{ github.repository_owner }}
           SETTING_JSON: city-settings.json
 
+      - name: Carte neofetch
+        run: python card.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+
       - name: Commit
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A profile-3d-contrib
+          git add -A profile-3d-contrib card.svg
           git diff --cached --quiet && exit 0
-          git commit -m "Ville 3D : mise à jour"
+          git commit -m "Ville 3D et carte : mise à jour"
           git push

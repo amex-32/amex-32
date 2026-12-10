@@ -11,19 +11,9 @@
 
 ## Salut, moi c'est Alexandre
 
-<img align="right" src="https://raw.githubusercontent.com/amex-32/noctule/main/docs/images/graph.png" width="380" alt="Graphe d'entités de Noctule">
-
-```python
-amex = {
-    "fait":     "des outils de bureau simples, surtout pour l'OSINT",
-    "aime":     ["le hors-ligne", "les données qui restent sur la machine"],
-    "code":     ["Python", "Go", "JavaScript"],
-    "outils":   ["Tkinter", "SQLite", "Ollama", "Git"],
-    "en_ce_moment": "Noctule",
-}
-```
-
-<br clear="right">
+<p align="center">
+  <img src="card.svg" alt="Carte de profil façon neofetch : avatar en ASCII, langages, contact et stats GitHub" width="100%">
+</p>
 
 ## J'aime vraiment la musique
 
