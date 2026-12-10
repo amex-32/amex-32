@@ -1,11 +1,11 @@
 {
   "type": "normal",
   "fileName": "profile-lime.svg",
-  "backgroundColor": "#e8e8e2",
-  "foregroundColor": "#141414",
-  "strongColor": "#3f6600",
-  "weakColor": "#5a5a5a",
-  "radarColor": "#3f6600",
+  "backgroundColor": "#1c1c1c",
+  "foregroundColor": "#e8e8e2",
+  "strongColor": "#c6ff3d",
+  "weakColor": "#8c8c8c",
+  "radarColor": "#c6ff3d",
   "growingAnimation": true,
-  "contribColors": ["#d6d6cf", "#c6ff3d", "#8fd400", "#5c9a00", "#3f6600"]
+  "contribColors": ["#2e2e2e", "#3f6600", "#5c9a00", "#8fd400", "#c6ff3d"]
 }

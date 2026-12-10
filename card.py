@@ -117,8 +117,8 @@ def render(ascii_art, lines):
     out = [
         f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-label="Carte de profil de {USER}">',
         "<style>text{font-family:Consolas,'DejaVu Sans Mono',Menlo,monospace;font-size:%dpx;white-space:pre}"
-        ".a{fill:#141414}.k{fill:#3f6600}.v{fill:#141414}.d{fill:#a8a8a0}.t{fill:#3f6600}</style>" % fs,
-        f'<rect width="{w}" height="{h}" rx="12" fill="#e8e8e2"/>',
+        ".a{fill:#8c8c8c}.k{fill:#c6ff3d}.v{fill:#e8e8e2}.d{fill:#6e6e6e}.t{fill:#c6ff3d}</style>" % fs,
+        f'<rect width="{w}" height="{h}" rx="12" fill="#1c1c1c"/>',
     ]
     for i, line in enumerate(ascii_art):
         out.append(f'<text x="30" y="{y0 + i * lh}" class="a" xml:space="preserve">{escape(line)}</text>')

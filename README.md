@@ -3,9 +3,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/amex-32/noctule"><img src="https://img.shields.io/github/stars/amex-32/noctule?style=for-the-badge&logo=github&label=Noctule&color=c6ff3d&labelColor=141414" alt="Étoiles de Noctule"></a>
-  <a href="https://github.com/amex-32?tab=followers"><img src="https://img.shields.io/github/followers/amex-32?style=for-the-badge&logo=github&color=c6ff3d&labelColor=141414" alt="Abonnés"></a>
-  <a href="https://portfolio.am3x.cc"><img src="https://img.shields.io/badge/Portfolio-portfolio.am3x.cc-c6ff3d?style=for-the-badge&labelColor=141414" alt="Mon portfolio"></a>
+  <a href="https://github.com/amex-32/noctule"><img src="https://img.shields.io/github/stars/amex-32/noctule?style=for-the-badge&logo=github&label=Noctule&color=c6ff3d&labelColor=1c1c1c" alt="Étoiles de Noctule"></a>
+  <a href="https://github.com/amex-32?tab=followers"><img src="https://img.shields.io/github/followers/amex-32?style=for-the-badge&logo=github&color=c6ff3d&labelColor=1c1c1c" alt="Abonnés"></a>
+  <a href="https://portfolio.am3x.cc"><img src="https://img.shields.io/badge/Portfolio-portfolio.am3x.cc-c6ff3d?style=for-the-badge&labelColor=1c1c1c" alt="Mon portfolio"></a>
   <img src="https://komarev.com/ghpvc/?username=amex-32&style=for-the-badge&color=c6ff3d&label=VISITES" alt="Visites du profil">
 </p>
 
