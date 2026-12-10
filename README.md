@@ -3,10 +3,10 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/amex-32/noctule"><img src="https://img.shields.io/github/stars/amex-32/noctule?style=for-the-badge&logo=github&label=Noctule&color=2ee6a6&labelColor=0b1320" alt="Étoiles de Noctule"></a>
-  <a href="https://github.com/amex-32?tab=followers"><img src="https://img.shields.io/github/followers/amex-32?style=for-the-badge&logo=github&color=7c5cff&labelColor=0b1320" alt="Abonnés"></a>
-  <a href="https://alexandre-k.vercel.app"><img src="https://img.shields.io/badge/Portfolio-alexandre--k.vercel.app-a3e635?style=for-the-badge&labelColor=0b1320" alt="Mon portfolio"></a>
-  <img src="https://komarev.com/ghpvc/?username=amex-32&style=for-the-badge&color=2ee6a6&label=VISITES" alt="Visites du profil">
+  <a href="https://github.com/amex-32/noctule"><img src="https://img.shields.io/github/stars/amex-32/noctule?style=for-the-badge&logo=github&label=Noctule&color=c6ff3d&labelColor=141414" alt="Étoiles de Noctule"></a>
+  <a href="https://github.com/amex-32?tab=followers"><img src="https://img.shields.io/github/followers/amex-32?style=for-the-badge&logo=github&color=c6ff3d&labelColor=141414" alt="Abonnés"></a>
+  <a href="https://portfolio.am3x.cc"><img src="https://img.shields.io/badge/Portfolio-portfolio.am3x.cc-c6ff3d?style=for-the-badge&labelColor=141414" alt="Mon portfolio"></a>
+  <img src="https://komarev.com/ghpvc/?username=amex-32&style=for-the-badge&color=c6ff3d&label=VISITES" alt="Visites du profil">
 </p>
 
 ## Salut, moi c'est amex
@@ -46,7 +46,7 @@ Lanceur OSINT de bureau pour Windows, Linux et macOS. Il regroupe les outils, su
 | [forum-team-xxl](https://github.com/amex-32/forum-team-xxl) | JavaScript | Forum musical (projet d'équipe) |
 | [boutique-js](https://github.com/amex-32/boutique-js) | JavaScript | Boutique e-commerce |
 | [pixelworld](https://github.com/amex-32/pixelworld) | JavaScript | PixelWorld |
-| [portfolio](https://github.com/amex-32/portfolio) | HTML | Mon portfolio : [alexandre-k.vercel.app](https://alexandre-k.vercel.app) |
+| [portfolio](https://github.com/amex-32/portfolio) | HTML | Mon portfolio : [portfolio.am3x.cc](https://portfolio.am3x.cc) |
 
 ## Stack
 
